@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Decode It</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">⌬</span>
+        <span class="logo-text">decode<em>it</em></span>
+      </div>
+      <div class="header-hint">unicode · base64 · url</div>
+    </header>
+
+    <main class="main">
+      <div class="input-section">
+        <div class="input-wrapper">
+          <textarea
+            id="inputText"
+            class="input-field"
+            placeholder="Paste any string here…&#10;&#10;Decode: \u0048\u0065\u006C\u006C\u006F  |  SGVsbG8=  |  Hello%20World&#10;Encode: Hello World → Base64 / Unicode / URL"
+            spellcheck="false"
+            autocomplete="off"
+          ></textarea>
+          <button id="clearBtn" class="clear-btn" title="Clear" aria-label="Clear">×</button>
+        </div>
+
+        <div class="action-row">
+          <div class="btn-group">
+            <button id="decodeBtn" class="action-btn decode-btn">
+              <svg width="13" height="13" viewBox="0 0 14 14" fill="none">
+                <path d="M10 4L6 7L10 10M4 7H13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Decode
+            </button>
+            <button id="encodeBtn" class="action-btn encode-btn">
+              Encode
+              <svg width="13" height="13" viewBox="0 0 14 14" fill="none">
+                <path d="M4 4L8 7L4 10M10 7H1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <div class="type-pills">
+            <button class="pill active" data-mode="base64">Base64</button>
+            <button class="pill" data-mode="unicode">Unicode</button>
+            <button class="pill" data-mode="url">URL</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="results" class="results hidden"></div>
+
+      <div id="emptyState" class="empty-state">
+        <div class="empty-icon">{ }</div>
+        <div class="empty-text">Results will appear here</div>
+      </div>
+    </main>
+  </div>
+
+  <script src="decoder.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

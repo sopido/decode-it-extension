@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Decode It",
+  "version": "1.0.0",
+  "description": "Instantly decode Unicode, Base64, and URL-encoded strings from selected text or paste to decode.",
+  "permissions": [
+    "contextMenus",
+    "scripting",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Decode It"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

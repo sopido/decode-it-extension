@@ -103,16 +103,6 @@ The extension does **not** request `<all_urls>` host permissions and does **not*
 
 ---
 
-## Roadmap
-
-- [ ] Publish to Chrome Web Store
-- [ ] JWT decode support
-- [ ] Hex decode/encode
-- [ ] History of recent decodes
-- [ ] Firefox / Edge support
-
----
-
 ## License
 
 MIT — free to use, modify, and distribute.
